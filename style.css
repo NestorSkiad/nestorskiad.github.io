@@ -6,7 +6,7 @@
     --color-accent: #d4a574;
     --color-border: #2a2a2a;
     
-    --font-display: 'Bodoni Moda', serif;
+    --font-display: 'DM Serif Display', serif;
     --font-body: 'Work Sans', sans-serif;
     
     --spacing-xs: 0.5rem;
@@ -102,13 +102,14 @@ a {
     gap: var(--spacing-lg);
 }
 
-.nav-menu a {
+.nav-menu a,.dropdown {
     font-size: 0.9rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     font-weight: 400;
     position: relative;
     transition: var(--transition);
+    display:block;
 }
 
 .nav-menu a::after {
@@ -124,6 +125,46 @@ a {
 
 .nav-menu a:hover::after {
     width: 100%;
+}
+
+/* ==================== Services Dropdown ==================== */
+
+.dropdown {
+    position: relative;
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(10, 10, 10, 0.95);
+    border: 1px solid var(--color-border);
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: var(--transition);
+}
+
+.dropdown-menu a {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    color: var(--color-text-light);
+}
+
+.dropdown-menu a:hover {
+    color: var(--color-accent);
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
 }
 
 /* ==================== Hero Section ==================== */
