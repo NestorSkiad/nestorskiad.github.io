@@ -381,7 +381,7 @@ p a {
 
 .about-text {
     margin: var(--spacing-lg) 0;
-    max-width: 600px;
+    max-width: 800px;
 }
 
 .about-text p {
@@ -416,6 +416,12 @@ p a {
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--color-text-light);
+}
+
+#video-container iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 
 /* ==================== Contact Section ==================== */
@@ -582,6 +588,14 @@ p a {
     
     .about-stats {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 1025px) {
+    #video-container {
+        position: sticky;
+        top: 8rem;
+        align-self: start;
     }
 }
 
