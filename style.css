@@ -260,6 +260,13 @@ a {
     }
 }
 
+/* ==================== Text ================================= */
+
+p a {
+    color: var(--color-accent);
+    text-decoration: underline dotted;
+}
+
 /* ==================== Portfolio Section ==================== */
 .portfolio {
     padding: var(--spacing-xxl) var(--spacing-lg);
