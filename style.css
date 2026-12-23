@@ -524,6 +524,11 @@ p a {
     .gallery {
         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     }
+
+    .about-image {
+        max-width: 500px;
+        margin: 0 auto;
+    }
 }
 
 @media (max-width: 768px) {
