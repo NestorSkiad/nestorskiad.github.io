@@ -524,6 +524,11 @@ p a {
     .gallery {
         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     }
+
+    .about-image {
+        max-width: 500px;
+        margin: 0 auto;
+    }
 }
 
 @media (max-width: 768px) {
@@ -572,6 +577,9 @@ p a {
 @media (max-width: 480px) {
     .nav-container {
         padding: var(--spacing-sm);
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--spacing-xs);
     }
     
     .logo {
@@ -581,6 +589,10 @@ p a {
     .nav-menu {
         gap: var(--spacing-sm);
     }
+
+    .nav + .about {
+        padding-top: 9rem;
+    }
     
     .hero {
         padding: var(--spacing-md);
@@ -588,6 +600,10 @@ p a {
     
     .about-stats {
         grid-template-columns: 1fr;
+    }
+
+    .logo-greek {
+        display: none;
     }
 }
 
